@@ -13,12 +13,12 @@
     "peakEquity": 50,
     "totalFees": 0.2648788410453712,
     "lastPx": {
-      "VUSA.L": 105.23249816894531,
-      "VWRL.L": 134.10000610351562,
-      "CSPX.L": 779.3099975585938,
-      "VGOV.L": 15.484999656677246
+      "VUSA.L": 102.54750061035156,
+      "VWRL.L": 130.75,
+      "CSPX.L": 756.1099853515625,
+      "VGOV.L": 15.562000274658203
     },
-    "equityNow": 45.72219967697201
+    "equityNow": 45.904543087324235
   },
   "positions": {
     "VGOV.L": {
@@ -115,6 +115,13 @@
     }
   ],
   "signals": [
+    {
+      "date": "2026-12-11",
+      "action": "HOLD",
+      "ticker": "VGOV.L",
+      "reason": "Hold VGOV.L (above trend, momentum 3.8%)",
+      "price": 15.562000274658203
+    },
     {
       "date": "2026-12-10",
       "action": "HOLD",
@@ -556,15 +563,19 @@
     {
       "d": "2026-12-10",
       "v": 45.72
+    },
+    {
+      "d": "2026-12-11",
+      "v": 45.9
     }
   ],
   "day": {
-    "date": "2026-12-10",
-    "startEquity": 45.72219967697201
+    "date": "2026-12-11",
+    "startEquity": 45.904543087324235
   },
   "meta": {
-    "lastEvalDate": "2026-12-10",
-    "lastRunAt": "2026-12-10T06:59:16.062Z",
+    "lastEvalDate": "2026-12-11",
+    "lastRunAt": "2026-12-11T08:35:37.166Z",
     "lastError": null,
     "consecutiveFails": 0,
     "haltReason": null,
