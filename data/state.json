@@ -116,6 +116,13 @@
   ],
   "signals": [
     {
+      "date": "2027-01-01",
+      "action": "HOLD",
+      "ticker": "VGOV.L",
+      "reason": "Hold VGOV.L (above trend, momentum 3.3%)",
+      "price": 15.4350004196167
+    },
+    {
       "date": "2026-12-31",
       "action": "HOLD",
       "ticker": "VGOV.L",
@@ -710,15 +717,19 @@
     {
       "d": "2026-12-31",
       "v": 45.6
+    },
+    {
+      "d": "2027-01-01",
+      "v": 45.6
     }
   ],
   "day": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "startEquity": 45.60379762203157
   },
   "meta": {
-    "lastEvalDate": "2026-12-31",
-    "lastRunAt": "2026-12-31T22:43:09.957Z",
+    "lastEvalDate": "2027-01-01",
+    "lastRunAt": "2027-01-01T22:48:45.818Z",
     "lastError": null,
     "consecutiveFails": 0,
     "haltReason": null,
